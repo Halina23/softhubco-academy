@@ -1,0 +1,17 @@
+# Dependências do Node (recriáveis com npm install)
+node_modules/
+
+# OpenTofu/Terraform: state e planos podem conter segredos
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.key
+
+# Arquivo pessoal de contexto (fica fora do repositório público)
+LEIA-PRIMEIRO.md
